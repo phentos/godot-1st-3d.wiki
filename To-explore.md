@@ -1,4 +1,4 @@
-from [Mob Scene](https://docs.godotengine.org/en/stable/getting_started/first_3d_game/04.mob_scene.html)
+Page: [Mob Scene](https://docs.godotengine.org/en/stable/getting_started/first_3d_game/04.mob_scene.html)  
 Class: [`CharacterBody3d`](https://docs.godotengine.org/en/stable/classes/class_characterbody3d.html#class-characterbody3d)
 
 
