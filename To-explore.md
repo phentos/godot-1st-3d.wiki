@@ -1,8 +1,8 @@
+# Vector usage
+
 Page: [Mob Scene](https://docs.godotengine.org/en/stable/getting_started/first_3d_game/04.mob_scene.html)  
 Class: [`CharacterBody3d`](https://docs.godotengine.org/en/stable/classes/class_characterbody3d.html#class-characterbody3d)
 
-
-What do these vectors represent in the scene? Need to visualize them.  
 
 1. *We calculate a forward velocity that represents the speed.*
 
@@ -11,3 +11,7 @@ What do these vectors represent in the scene? Need to visualize them.
 2. *We then rotate the velocity vector based on the mob's Y rotation in order to move in the direction the mob is looking.*
 
 	`velocity = velocity.rotated(Vector3.UP, rotation.y)`
+
+# Node terminology
+
+1. Pivot ...?
