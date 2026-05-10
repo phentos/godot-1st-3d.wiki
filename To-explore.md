@@ -15,3 +15,7 @@ Class: [`CharacterBody3d`](https://docs.godotengine.org/en/stable/classes/class_
 # Node terminology
 
 1. Pivot ...?
+
+# Pathing
+
+`PathFollow3D.progress_ratio`
