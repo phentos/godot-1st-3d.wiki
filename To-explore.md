@@ -11,6 +11,9 @@ Class: [`CharacterBody3d`](https://docs.godotengine.org/en/stable/classes/class_
 2. *We then rotate the velocity vector based on the mob's Y rotation in order to move in the direction the mob is looking.*
 
 	`velocity = velocity.rotated(Vector3.UP, rotation.y)`
+3. "roughly above"
+
+	`Vector3.UP.dot(collision.get_normal()) > 0.1`
 
 # Node terminology
 
