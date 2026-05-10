@@ -18,4 +18,4 @@ Class: [`CharacterBody3d`](https://docs.godotengine.org/en/stable/classes/class_
 
 # Pathing
 
-`PathFollow3D.progress_ratio`
+`PathFollow3D.progress_ratio` (the proportion of the path completed, `0.0 -> 1.0`) ... but how the path was formed in the visual editor mode was uncertain
