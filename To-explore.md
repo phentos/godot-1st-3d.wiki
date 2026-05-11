@@ -1,4 +1,4 @@
-# Vector usage
+# Vector/physics usage
 
 Page: [Mob Scene](https://docs.godotengine.org/en/stable/getting_started/first_3d_game/04.mob_scene.html)  
 Class: [`CharacterBody3d`](https://docs.godotengine.org/en/stable/classes/class_characterbody3d.html#class-characterbody3d)
@@ -14,6 +14,10 @@ Class: [`CharacterBody3d`](https://docs.godotengine.org/en/stable/classes/class_
 3. "roughly above"
 
 	`Vector3.UP.dot(collision.get_normal()) > 0.1`
+
+4. "this will make the character arc while jumping"
+
+	`$Pivot.rotation.x = PI / 6 * velocity.y / jump_impulse`
 
 # Node terminology
 
