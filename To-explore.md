@@ -18,6 +18,7 @@ Class: [`CharacterBody3d`](https://docs.godotengine.org/en/stable/classes/class_
 # Node terminology
 
 1. Pivot ...?
+   > Animations update the properties of the animated nodes every frame, overriding initial values. If we directly animated the Player node, it would prevent us from moving it in code. This is where the Pivot node comes in handy: even though we animated the Character, we can still move and rotate the Pivot and layer changes on top of the animation in a script.
 
 # Pathing
 
